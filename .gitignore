@@ -1,0 +1,11 @@
+data/
+src/model.pkl
+src/metrics.json
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+*.egg-info/
+.DS_Store
+.ipynb_checkpoints/
